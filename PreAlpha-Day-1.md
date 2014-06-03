@@ -21,8 +21,8 @@ public class BlockTrailAuthoritySystem extends BaseComponentSystem { }
 Now we are ready to hook in to the moved event for characters in the game so that we can spawn blocks behind them. Method signatures for events follow a pattern similar to below.  Note that the EntityRef is the game entity that the event was triggered on. `@ReceiveEvent` lets the engine know that this is an event handler for the event listed as the first parameter.
 
 ```java
-    @ReceiveEvent
-    public void onCharacterMoved(MovedEvent event, EntityRef character) { }
+@ReceiveEvent
+public void onCharacterMoved(MovedEvent event, EntityRef character) { }
 ```
 
 From here it is a matter of creating your logic that you want to happen whenever a character moves.  In our case, we are going to:
