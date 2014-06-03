@@ -67,6 +67,6 @@ public class BlockTrailAuthoritySystem extends BaseComponentSystem {
 
 There are a few parts that I have not mentioned yet:
 - The `@In` annotation allows for dependency injection from the Terasology game engine.  These fields are set after your component system is instantiated from the already created cache of systems.
-- `blockManager.getBlock("Core:Stone")` this uses the uri convention of "<ModuleName>:<BlockName>"
+- `blockManager.getBlock("Core:Stone")` this uses the uri convention of "[ModuleName]:[BlockName]"
 - `@RegisterSystem(RegisterMode.AUTHORITY)` You may have been wondering why we called our class an "Authority" system.  That is because we want it to only run on the server side.  The changes we do from the server side will be propagated to all the other connected player's client.
 
