@@ -9,7 +9,7 @@ This will create the folder structure you need to get started creating a module.
 Then, we need to create the project file for intellij using:
 `gradlew idea`
 
-First we are going to create the system that spawns blocks in the world behind the player's character.  We do this by creating a component system that listens to all the movement events from all the characters and places a block in the world once they leave a block.
+We are going to create the system that spawns blocks in the world behind the player's character.  We do this by creating a component system that listens to all the movement events from all the characters and places a block in the world once they leave a block.
 
 Create a class org.terasology.snakeTournament.systems.BlockTrailAuthoritySystem.  We will extend the provided convenience class BaseComponentSystem which gives us the underlying plumbing for free. 
 We also need to decorate this class with the `@RegisterSystem` so that the game engine knows to load this with the other game mechanisms.
@@ -25,10 +25,11 @@ Now we are ready to hook in to the moved event for characters in the game so tha
 public void onCharacterMoved(MovedEvent event, EntityRef character) { }
 ```
 
-From here it is a matter of creating your logic that you want to happen whenever a character moves.  In our case, we are going to:
+From here it is a matter of creating your logic that you want to happen whenever a character moves.  In our case, we are going to...
+
 1. Find the character's previous position
 2. Check if it is different from the current position
-4. If not the same, insert blocks into the world
+3. If not the same, insert blocks into the world
 
 Your class will now look something like this:
 ```java
