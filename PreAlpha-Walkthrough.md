@@ -1,1 +1,1 @@
-[Day one - Block Trail](PreAlpha-Day 1)
+[Day one - Block Trail](PreAlpha-Day 1) - [commit](https://github.com/Terasology/SnakeTournament/commit/ad41c64529dc6f76d8ec41871680ce90ffa5c128)
