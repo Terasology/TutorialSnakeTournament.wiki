@@ -1,13 +1,12 @@
-Before starting, you may want to familiarize yourself with the getting started wiki pages on the Terasology github site. [Contributer Guide](https://github.com/MovingBlocks/Terasology/wiki/Contributor-Guide) [Modding Guide](https://github.com/MovingBlocks/Terasology/wiki/Modding-Guide)
+Before starting, you may want to familiarize yourself with the getting started wiki pages on the Terasology github site.  
+* [Developing Modules](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules)
 
-Please get the Terasology source and plunk it on your hard drive somewhere.
+Please get the Terasology source and plunk it on your hard drive somewhere. For more information on how to do so, please refer to the [Preparing an Engine Workspace] (https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) guide
 
-Create your new module from the command line of your Terasology project folder
-`gradlew createModuleSnakeTournament`
-This will create the folder structure you need to get started creating a module.
+To create your new module via the command line of your Terasology project folder, run `gradlew createModuleSnakeTournament` (UNIX OS) or `./gradlew createModuleSnakeTournament` (Windows OS). This will create the folder structure you need to get started creating a module.
 
 Then, we need to create the project file for intellij using:
-`gradlew idea`
+`gradlew idea` (UNIX OS) or `./gradlew idea` (Windows OS)
 
 We are going to create the system that spawns blocks in the world behind the player's character.  We do this by creating a component system that listens to all the movement events from all the characters and places a block in the world once they leave a block.
 
