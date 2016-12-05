@@ -121,5 +121,5 @@ public class SnakeTournamentAuthoritySystem extends BaseComponentSystem {
 And what should we do when the player gets trapped?  Well, annihilate them of course!
 
 ```java
-    character.send(new DoDamageEvent(999));
+    character.send(new DoDamageEvent(999)); //Damages the player so it dies
 ```
