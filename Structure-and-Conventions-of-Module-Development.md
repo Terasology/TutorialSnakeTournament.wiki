@@ -1,5 +1,3 @@
-# Structure and Conventions of Module Development
-
 Before we start building our module, we should first understand the basic structure of modules. Modules should have a collection of folders, each storing a vital component of the module. 
 
 The following are some examples of vital components which modules should have:
