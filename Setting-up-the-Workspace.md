@@ -1,5 +1,3 @@
-# Setting up the Workspace
-
 Before starting, you may want to familiarize yourself with the getting started wiki pages on the Terasology github site.  
 * [Developing Modules](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules)
 
