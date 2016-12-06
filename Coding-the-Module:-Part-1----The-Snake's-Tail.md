@@ -1,6 +1,6 @@
 **If you do not understand what we're building, please refer to [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)). In short, we are building a module which will allow players to simulate the game Snake in Terasology.**
 
-**If you ever get lost as to how the code is supposed to look, feel free to check out the [GitHub]**(https://github.com/Terasology/SnakeTournament)
+**If you ever get lost as to how the code is supposed to look, feel free to check out the [GitHub](https://github.com/Terasology/SnakeTournament)**
 
 ### Creating the 'Snake's tail
 To simulate the 'Snake's tail,' we are going to create the system that spawns blocks in the world behind the player's character.  We do this by creating a component system that listens to all the movement events from all the characters and places a block in the world once they leave a block.
