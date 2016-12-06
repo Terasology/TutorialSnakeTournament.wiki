@@ -13,7 +13,7 @@ private boolean isPositionTrapped(Vector3i position) {
     for (Side side : Side.horizontalSides()) {
         Vector3i adjacentBlockPosition = side.getAdjacentPos(position);
         //If block is not air, then increase surroundedSideCount by 1
-        if (worldProvider.getBlock(adjacentBlockPosition) != BlockManager.getAir()) {
+        if (worldProvider.getBlock(adjacentBlockPosition) != BlockManager.getBlock(BlockManager.AIR_ID)) {
             surroundedSideCount++;
         }
     }
