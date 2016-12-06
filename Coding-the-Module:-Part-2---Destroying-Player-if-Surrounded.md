@@ -60,3 +60,21 @@ To address this situation, we can destroy the player by dealing a huge amount of
 ```
 
 We can place this block of code in the `onCharacterTrapped(CharacterTrappedEvent event, EntityRef character)` method.
+
+DoDamageEvent is a part of the Core Module. Thus, we would need to create a dependency on the Core module. To do this, go to SnakeTournament's `module.txt` file and under dependencies, put in the `ID` and `minVersion` of the dependency required. It should look like this:
+```
+{
+    "id" : "SnakeTournament",
+    "version" : "0.1.0-SNAPSHOT",
+    "author" : "",
+    "displayName" : "SnakeTournament",
+    "description" : "",
+    "dependencies" : [
+          {
+                "id" : "Core",
+                "minVersion" : "1.0.0"
+          },
+    ],
+    "serverSideOnly" : false
+}
+```
