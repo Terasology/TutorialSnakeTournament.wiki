@@ -1,5 +1,3 @@
-# Coding the Module: Part 2 - Destroying Player if Surrounded
-
 Let us create a scenario.  We want to be able to determine when a player gets trapped between blocks and can no longer move (thus creating our snake game lose condition).  To do this, we need to add some logic that can check each of the horizontal sides of the player, and determine if they are all not air:
 
 ```java
