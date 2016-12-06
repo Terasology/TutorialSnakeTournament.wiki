@@ -1,5 +1,3 @@
-# Coding the Module: Part 1 - The Snake's Tail
-
 **If you do not understand what we're building, please refer to [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)). In short, we are building a module which will allow players to simulate the game Snake in Terasology.**
 
 ### Creating the 'Snake's tail
