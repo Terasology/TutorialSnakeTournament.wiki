@@ -1,4 +1,4 @@
-**If you do not understand what we're building, please refer to [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)). In short, we are building a module which will allow players to simulate the game Snake in Terasology.**
+**If you do not understand what we're building, please refer to [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)). In short, we are building a module which will allow players to simulate the game Snake in Terasology.
 
 **If you ever get lost as to how the code is supposed to look, feel free to check out the [GitHub](https://github.com/Terasology/SnakeTournament)
 
