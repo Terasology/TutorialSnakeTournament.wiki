@@ -177,3 +177,8 @@ To address this situation, we can destroy the player by dealing a huge amount of
 ```
 
 We can place this block of code in the `onCharacterTrapped(CharacterTrappedEvent event, EntityRef character)` method.
+
+
+## Conclusion
+
+Congratulations! You've built your first module for Terasology! We are excited to see what you can contribute to the world of Terasology. For additional information regarding developing modules, please check out our [wiki](https://github.com/MovingBlocks/Terasology/wiki)!
