@@ -65,7 +65,7 @@ DoDamageEvent is a part of the Core Module. Thus, we would need to create a depe
 ```
 {
     "id" : "SnakeTournament",
-    "version" : "0.1.0-SNAPSHOT",
+    "version" : "0.1.0",
     "author" : "",
     "displayName" : "SnakeTournament",
     "description" : "",
